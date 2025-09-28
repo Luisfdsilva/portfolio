@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Pessoal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="https://wa.me/5518997742794?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20seus%20serviços"
+    class="whatsapp-float" target="_blank" title="Fale comigo no WhatsApp">
+    <i class="fab fa-whatsapp fa-2x"></i>
+  </a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#fff" viewBox="0 0 24 24">
+
+    <!-- Partículas decorativas -->
+    <div class="particulas"></div>
+
+    <!-- Navbar responsiva -->
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Portfólio</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuFull">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="menuFull">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Menu</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+          </div>
+          <div class="offcanvas-body d-flex flex-column justify-content-center align-items-center">
+            <ul class="navbar-nav text-center">
+              <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+              <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+              <li class="nav-item"><a class="nav-link" href="#projetos">Serviços</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div class="mt-4">
+              <a href="https://wa.me/5518997742794?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20seus%20serviços"
+                target="_blank" class="btn btn-outline-light btn-lg">
+                Entrar em contato
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Cabeçalho -->
+     
+<div class="container my-5">
+  <div class="row align-items-center">
+    <!-- Perfil -->
+    <div class="col-lg-6 mb-4 mb-lg-0">
+      <div class="text-center">
+        <img src="./img/eu.webp" alt="Foto de Luís Silva" 
+             class="rounded-circle img-fluid mb-3 profile-img" />
+        <h1 class="fw-bold">Luís Silva</h1>
+        <p class="lead text-muted">Técnico em Prótese Dentária</p>
+        <div class="d-flex justify-content-center gap-3 mt-3">
+          <a href="https://wa.me/5518997742794?text=Olá%2C%20gostaria%20de%20saber%20mais%20sobre%20seus%20serviços" 
+             target="_blank" class="btn btn-success btn-lg d-flex align-items-center gap-2 hover-grow">
+            <i class="fab fa-whatsapp"></i> 
+          </a>
+          <a href="https://www.linkedin.com/in/seu-perfil" 
+             target="_blank" class="btn btn-primary btn-lg d-flex align-items-center gap-2 hover-grow">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sobre mim -->
+    <div class="col-lg-6">
+      <h2 class="text-center mb-4">Sobre mim</h2>
+      <p class="text-justify fs-6">
+        Técnico em Prótese Dentária com mais de 10 anos de experiência, especializado em aplicação de
+        cerâmica e protocolo de Branemark. Possui sólida atuação na confecção de próteses fixas sobre implantes, com
+        domínio técnico em estética, funcionalidade e integração biomecânica. Expert em técnicas de estratificação cerâmica,
+        acabamento e personalização de peças, garantindo resultados naturais e de alta durabilidade. Reconhecido pela precisão
+        nos processos laboratoriais, conhecimento aprofundado em sistemas cerâmicos e excelência na execução de protocolos
+        implantossuportados. Comprometido com a atualização constante em materiais e tecnologias odontológicas, sempre alinhado
+        às exigências clínicas e às expectativas dos pacientes.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Serviços -->
+    <section id="projetos" class="container my-5">
+      <h2 class="text-center mb-4">Serviços</h2>
+      <div class="row g-4">
+        <!-- Card exemplo -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="./img/trabalho1.jpg" class="card-img-top" alt="Loja de Carros" />
+            <div class="card-body">
+              <h5 class="card-title">Protocolo Resina ou Cerâmico</h5>
+              <p class="card-text">Oferece uma estética natural e uma solução duradoura para pacientes que perderam todos os dentes de uma arcada. 
+                fabricação da estrutura em metal ou cerâmica. </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="./img/trabalho2.jpg" class="card-img-top" alt="Loja de Carros" />
+            <div class="card-body">
+              <h5 class="card-title">Unitarios Cerâmico</h5>
+              <p class="card-text">Cerâmica pura são próteses dentárias de porcelana sem estrutura interna de metal, que oferecem um resultado estético superior,
+                imitando o dente natural com alta transluscência. </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="./img/trabalho3.jpg" class="card-img-top" alt="Loja de Carros" />
+            <div class="card-body">
+              <h5 class="card-title">Metalo Cerâmica, Unitario</h5>
+              <p class="card-text">
+                Estrutura interna de metal para suportar uma cobertura externa de porcelana, sendo uma opção resistente e 
+                durável para repor um dente perdido ou restaurar um dente muito danificado</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="./img/trabalho4.jpg" class="card-img-top" alt="Loja de Carros" />
+            <div class="card-body">
+              <h5 class="card-title">Lentes de Contato</h5>
+              <p class="card-text"> 
+                Devido à sua espessura reduzida, são chamadas de "lentes de contato" e são um tratamento estético minimamente invasivo, 
+                que oferece resultados duradouros e uma aparência natural aos dentes. </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="./img/trabalho5.jpg" class="card-img-top" alt="Loja de Carros" />
+            <div class="card-body">
+              <h5 class="card-title">Dissilicato de Lítio</h5>
+              <p class="card-text">
+                Prótese dentária feita de um material cerâmico de alta resistência e estética, 
+                conhecido pela sua translucidez e semelhança com a cor e os dentes naturais. </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="./img/trabalho6.jpg" class="card-img-top" alt="Loja de Carros" />
+            <div class="card-body">
+              <h5 class="card-title">Metalo Cerâmica, Fixa</h5>
+              <p class="card-text">
+                Estrutura interna de metal para suportar uma cobertura externa de porcelana, sendo uma opção resistente e 
+                durável para repor um dente perdido ou restaurar um dente muito danificado</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repita os cards para os demais serviços -->
+        <!-- ... -->
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+<section id="depoimentos" class="container my-5">
+  <h2 class="text-center mb-4">Depoimentos</h2>
+  <div class="row g-4">
+    
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm text-center p-3">
+        <img src="./img/magali.jpg" alt="Foto de Dra Magali" 
+             class="rounded-circle img-fluid mx-auto mb-3" 
+             style="width: 80px; height: 80px; object-fit: cover;">
+        <p class="card-text">"Luís é extremamente profissional. O resultado ficou perfeito e superou minhas expectativas!"</p>
+        <h6 class="card-subtitle text-muted text-end">– Dra Magali, Paraguaçu Paulista/SP</h6>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm text-center p-3">
+        <img src="./img/thiago.jpg" alt="Foto de Dr Thiago" 
+             class="rounded-circle img-fluid mx-auto mb-3" 
+             style="width: 80px; height: 80px; object-fit: cover;">
+        <p class="card-text">"Atendimento excelente e muito capricho nos detalhes. Recomendo de olhos fechados."</p>
+        <h6 class="card-subtitle text-muted text-end">– Dr Thiago Cilo, Paraguaçu Paulista/SP</h6>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm text-center p-3">
+        <img src="./img/cilo.jpg" alt="Foto de Dr José Carlos" 
+             class="rounded-circle img-fluid mx-auto mb-3" 
+             style="width: 80px; height: 80px; object-fit: cover;">
+        <p class="card-text">"Fiquei muito satisfeito com o trabalho. Profissional dedicado e muito competente."</p>
+        <h6 class="card-subtitle text-muted text-end">– Dr José Carlos Cilo, Assis/SP</h6>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm text-center p-3">
+        <img src="./img/ana.jpg" alt="Foto de Dra Ana Paula" 
+             class="rounded-circle img-fluid mx-auto mb-3" 
+             style="width: 80px; height: 80px; object-fit: cover;">
+        <p class="card-text">“Sempre entrega com precisão, estética e pontualidade. Meus pacientes ficam muito satisfeitos!”</p>
+        <h6 class="card-subtitle text-muted text-end">– Dra Ana Paula, Quatá/SP</h6>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm text-center p-3">
+        <img src="./img/fernanda.jpeg" alt="Foto de Dra Fernanda" 
+             class="rounded-circle img-fluid mx-auto mb-3" 
+             style="width: 80px; height: 80px; object-fit: cover;">
+        <p class="card-text">“Fui indicado por um amigo e fiquei impressionado com a qualidade. A prótese ficou perfeita, e o atendimento foi rápido e humanizado. Profissional nota 10!”</p>
+        <h6 class="card-subtitle text-muted text-end">– Dra Fernanda Lima, Assis/SP</h6>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm text-center p-3">
+        <img src="./img/joao.png" alt="Foto de Dr João Carlos" 
+             class="rounded-circle img-fluid mx-auto mb-3" 
+             style="width: 80px; height: 80px; object-fit: cover;">
+        <p class="card-text">“O trabalho do Luís é impecável! Além de muito atencioso, ele me explicou cada etapa do processo. O resultado ficou natural e confortável. Recomendo sem pensar duas vezes!”</p>
+        <h6 class="card-subtitle text-muted text-end">– Dr João Carlos, Tupã/SP</h6>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Contato -->
+    <section id="contato" class="container my-5">
+      <h2 class="text-center mb-4">Entre em contato</h2>
+      <form id="formulario" onsubmit="enviarWhats(event)">
+        <div class="mb-3">
+          <input type="text" class="form-control" id="nome" placeholder="Seu nome" required />
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" id="menssagem" rows="5" placeholder="Digite sua mensagem" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-success">Enviar via WhatsApp</button>
+      </form>
+    </section>
+
+    <!-- Rodapé -->
+  <footer class="bg-dark text-white py-4 mt-5">
+  <div class="container text-center">
+    <p class="mb-3">© 2025 <strong>Luís Silva</strong>. Todos os direitos reservados.</p>
+    <div class="d-flex justify-content-center gap-4">
+      <a href="https://wa.me/5518997742794" target="_blank" class="text-white fs-5 hover-grow">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/seu-perfil" target="_blank" class="text-white fs-5 hover-grow">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="mailto:contato@luisprotesedentaria.com" class="text-white fs-5 hover-grow">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function enviarWhats(event) {
+        event.preventDefault();
+        const nome = document.getElementById('nome').value;
+        const mensagem = document.getElementById('menssagem').value;
+        const telefone = '5518997742794';
+        const texto = `Olá! Me chamo ${nome}, ${mensagem}`;
+        const msgFormatada = encodeURIComponent(texto);
+        const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
+        window.open(url, '_blank');
+      }
+    </script>
+</body>
+
+</html>
